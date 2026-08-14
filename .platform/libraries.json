@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "libraries": [
+    {
+      "name": "io.github.ghostbuster91:chessLib_2.13:v0.0.2",
+      "kind": "JAR",
+      "classes": [
+        "../../.platform/caches/resolved-deps/io/github/ghostbuster91/chessLib_2.13/v0.0.2/chessLib_2.13-v0.0.2.jar",
+        "../../.platform/caches/resolved-deps/io/github/ghostbuster91/chessModel_2.13/v0.0.2/chessModel_2.13-v0.0.2.jar",
+        "../../.platform/caches/resolved-deps/com/beachape/enumeratum_2.13/1.6.1/enumeratum_2.13-1.6.1.jar",
+        "../../.platform/caches/resolved-deps/io/estatico/newtype_2.13/0.4.4/newtype_2.13-0.4.4.jar",
+        "../../.platform/caches/resolved-deps/org/scala-lang/scala-library/2.13.2/scala-library-2.13.2.jar",
+        "../../.platform/caches/resolved-deps/com/beachape/enumeratum-macros_2.13/1.6.1/enumeratum-macros_2.13-1.6.1.jar",
+        "../../.platform/caches/resolved-deps/org/scala-lang/scala-reflect/2.13.2/scala-reflect-2.13.2.jar"
+      ],
+      "sources": [
+        "../../.platform/caches/resolved-deps/io/github/ghostbuster91/chessLib_2.13/v0.0.2/chessLib_2.13-v0.0.2-sources.jar",
+        "../../.platform/caches/resolved-deps/io/github/ghostbuster91/chessModel_2.13/v0.0.2/chessModel_2.13-v0.0.2-sources.jar",
+        "../../.platform/caches/resolved-deps/com/beachape/enumeratum_2.13/1.6.1/enumeratum_2.13-1.6.1-sources.jar",
+        "../../.platform/caches/resolved-deps/io/estatico/newtype_2.13/0.4.4/newtype_2.13-0.4.4-sources.jar",
+        "../../.platform/caches/resolved-deps/org/scala-lang/scala-library/2.13.2/scala-library-2.13.2-sources.jar",
+        "../../.platform/caches/resolved-deps/com/beachape/enumeratum-macros_2.13/1.6.1/enumeratum-macros_2.13-1.6.1-sources.jar",
+        "../../.platform/caches/resolved-deps/org/scala-lang/scala-reflect/2.13.2/scala-reflect-2.13.2-sources.jar"
+      ]
+    }
+  ]
+}
