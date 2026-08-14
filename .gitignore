@@ -2,6 +2,7 @@
 /build
 /build/
 /.idea/
+/.platform/
 local.properties
 .iml
 .DS_Store
