@@ -31,7 +31,7 @@ res = ["src/release/res"]
 resources = ["src/release/resources"]
 
 [dependencies]
-implementation = ["io.github.ghostbuster91:chessLib_2.13:v0.0.2"]
+implementation = ["io.github.ghostbuster91:chessLib_2.13:v0.0.2", "com.google.android.gms:play-services-nearby:18.1.0"]
 
 [android]
 namespace = "com.example.chess"
