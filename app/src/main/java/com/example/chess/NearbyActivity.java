@@ -30,3 +30,11 @@ import com.google.android.gms.nearby.connection.Strategy;
 import java.nio.charset.StandardCharsets;
 import java.util.HashSet;
 import java.util.Set;
+
+
+public class NearbyActivity extends Activity {
+ private static final String TAG = "NearbyActivity";
+ private static final String SERVICE_ID = "com.example.chess.SERVICE_ID";
+ private static final int RC_PERMISSIONS = 1001;
+
+}
